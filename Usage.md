@@ -5,10 +5,10 @@
 4. Services/IAM/Roles - [Create Role], say, "onerole"
 5. Services/Lambda - [Create function], say, "onefn"
 6. -> onefn
-7. In the "Function code" panel:</br>
-   Code Entry Type: Upload a zip or jar file</br>
-   Runtime: Java 8</br>
-   Handler: example.Hello::handleRequest</br>
-   Function package: [Upload]<< select target/example-1.0.0.jar >></br>
+7. In the "Function code" panel:<br/>
+   Code Entry Type: Upload a zip or jar file<br/>
+   Runtime: Java 8<br/>
+   Handler: example.Hello::handleRequest<br/>
+   Function package: [Upload]<< select target/example-1.0.0.jar >><br/>
 
 8. 
