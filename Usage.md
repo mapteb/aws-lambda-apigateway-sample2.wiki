@@ -4,6 +4,11 @@
 3. Login to: https://console.aws.amazon.com
 4. Services/IAM/Roles - [Create Role], say, "onerole"
 5. Services/Lambda - [Create function], say, "onefn"
-6. Click onefn link
+6. -> onefn
+7. In the "Function code" panel:
+   Code Entry Type: Upload a zip or jar file
+   Runtime: Java 8
+   Handler: example.Hello::handleRequest
+   Function package: [Upload]<< select target/example-1.0.0.jar >>
 
-7. 
+8. 
