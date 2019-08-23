@@ -5,7 +5,9 @@
 4. Services/IAM/Roles - [Create Role], say, "onerole"
 5. Services/Lambda - [Create function], say, "onefn"
 6. -> onefn
-7. In the "Function code" panel:<br/>
+7. In the "Designer" panel select the large onefn button (just above the Layers button).
+   The "Function code" panel should now be visible just below the "Designer" panel.
+8. In the "Function code" panel:<br/>
    Code Entry Type: Upload a zip or jar file<br/>
    Runtime: Java 8<br/>
    Handler: example.Hello::handleRequest<br/>
